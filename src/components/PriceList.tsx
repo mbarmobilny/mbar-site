@@ -150,13 +150,19 @@ export function PriceList({ onNavigate }: PriceListProps) {
                   {pkg.capacity}
                 </p>
 
-                <div className="mb-10 pb-8 border-b border-primary/20 flex items-baseline">
-                  <span className="text-3xl text-primary font-sans">
-                    {pkg.price}
-                  </span>
-                  <span className="text-xl text-primary/60 font-serif ml-2 font-light">
-                    / {pkg.guestCount}
-                  </span>
+                <div className="mb-10 pb-8 border-b border-primary/20">
+                  <div className="flex items-baseline">
+                    <span className="text-3xl text-primary font-sans">
+                      {pkg.price}
+                    </span>
+                    <span className="text-xl text-primary/60 font-serif ml-2 font-light">
+                      / {pkg.guestCount}
+                    </span>
+                  </div>
+                  <p className="mt-4 text-sm text-primary/80 leading-snug">
+                    <sup style={{ top: "-0.25em" }}>*</sup>
+                    {getTranslation(language, "priceExcludesAlcohol")}
+                  </p>
                 </div>
 
                 <ul className="space-y-6">
