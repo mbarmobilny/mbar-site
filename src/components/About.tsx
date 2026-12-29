@@ -89,7 +89,7 @@ export function About() {
                     String(years)
                   )}
                 </p>
-                <p className="text-primary/60 leading-relaxed font-light border-l-2 border-secondary pl-6">
+                <p className="text-primary/80 leading-relaxed font-light border-l-2 border-secondary pl-6">
                   {getTranslation(language, "aboutText2")}
                 </p>
               </div>
@@ -110,7 +110,7 @@ export function About() {
               ].map((item, i, arr) => (
                 <div key={i} className="flex items-center gap-8">
                   <div>
-                    <p className="text-[10px] uppercase tracking-[0.2em] text-primary/40">
+                    <p className="text-[10px] uppercase tracking-[0.2em] text-primary/80">
                       {item.label}
                     </p>
                     <p className="text-primary font-serif text-lg mt-1">
@@ -154,7 +154,7 @@ export function About() {
                   i < 2 ? "border-b md:border-b-0 border-white/10" : ""
                 }`}
               >
-                <span className="text-secondary text-[10px] uppercase tracking-[0.2em]">
+                <span className="text-gold-light text-[10px] uppercase tracking-[0.2em]">
                   {stat.label}
                 </span>
                 <span className="font-serif text-[#faf9f7] about-stats-value">
@@ -174,7 +174,7 @@ export function About() {
       {/* ── Divider strip ── */}
       <div className="w-full border-b border-primary/10 bg-[#faf9f7]">
         <Container className="py-5 flex items-center justify-between">
-          <span className="text-[10px] uppercase tracking-[0.25em] text-primary/30">
+          <span className="text-[10px] uppercase tracking-[0.25em] text-primary/80">
             {getTranslation(language, "craftTagline")}
           </span>
         </Container>
@@ -206,7 +206,7 @@ export function About() {
                   <h3 className="text-3xl md:text-5xl font-serif text-primary leading-tight mb-8 whitespace-pre-line">
                     {block.title}
                   </h3>
-                  <p className="text-primary/60 font-light leading-relaxed border-l-2 border-secondary pl-6 max-w-md">
+                  <p className="text-primary/80 font-light leading-relaxed border-l-2 border-secondary pl-6 max-w-md">
                     {block.desc}
                   </p>
                 </div>
@@ -223,7 +223,7 @@ export function About() {
             <h3 className="text-3xl md:text-6xl font-serif">
               {getTranslation(language, "valuesTitle")}
             </h3>
-            <p className="text-white/40 text-sm font-light leading-relaxed max-w-xs md:text-right hidden md:block">
+            <p className="text-white/70 text-sm font-light leading-relaxed max-w-xs md:text-right hidden md:block">
               {getTranslation(language, "ourValues")}
             </p>
           </div>
@@ -237,7 +237,7 @@ export function About() {
                 <h4 className="text-lg md:text-2xl font-serif text-[#faf9f7]">
                   {getTranslation(language, v.key)}
                 </h4>
-                <p className="text-white/50 leading-relaxed font-light border-l-2 border-secondary/50 pl-4 md:pl-5 text-sm min-w-0 break-words">
+                <p className="text-white/70 leading-relaxed font-light border-l-2 border-secondary/50 pl-4 md:pl-5 text-sm min-w-0 break-words">
                   {getTranslation(language, v.descKey)}
                 </p>
               </div>

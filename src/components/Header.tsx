@@ -190,7 +190,7 @@ export function Header({ currentPage, onNavigate }: HeaderProps) {
                     className={`text-2xl font-serif text-left py-2 border-b border-primary/5 ${
                       currentPage === item.id
                         ? "text-primary font-medium"
-                        : "text-primary/70"
+                        : "text-primary/80"
                     }`}
                   >
                     {item.name}
@@ -202,7 +202,7 @@ export function Header({ currentPage, onNavigate }: HeaderProps) {
                       toggleLanguage();
                       closeMenu();
                     }}
-                    className="text-lg font-medium text-primary/70 hover:text-primary"
+                    className="text-lg font-medium text-primary/80 hover:text-primary"
                   >
                     {language === "pl"
                       ? getTranslation(language, "switchToEn")
@@ -244,7 +244,7 @@ export function Header({ currentPage, onNavigate }: HeaderProps) {
                   className={`relative text-sm font-medium tracking-widest uppercase py-2 transition-colors ${
                     currentPage === item.id
                       ? "text-primary font-semibold"
-                      : "text-primary/70 hover:text-primary"
+                      : "text-primary/80 hover:text-primary"
                   }`}
                 >
                   {item.name}

@@ -137,7 +137,7 @@ export function PriceList({ onNavigate }: PriceListProps) {
               }`}
             >
               {pkg.popular && (
-                <div className="absolute top-0 right-0 bg-secondary text-primary text-xs font-bold uppercase tracking-widest px-4 py-2">
+                <div className="absolute top-0 right-0 bg-secondary text-on-gold text-xs font-bold uppercase tracking-widest px-4 py-2">
                   {getTranslation(language, "popular")}
                 </div>
               )}
@@ -146,7 +146,7 @@ export function PriceList({ onNavigate }: PriceListProps) {
                 <h3 className="text-3xl font-serif text-primary mb-1">
                   {pkg.name}
                 </h3>
-                <p className="text-[12px] text-primary/60 uppercase tracking-widest mb-5">
+                <p className="text-[12px] text-primary/80 uppercase tracking-widest mb-5">
                   {pkg.capacity}
                 </p>
 
@@ -155,7 +155,7 @@ export function PriceList({ onNavigate }: PriceListProps) {
                     <span className="text-3xl text-primary font-sans">
                       {pkg.price}
                     </span>
-                    <span className="text-xl text-primary/60 font-serif ml-2 font-light">
+                    <span className="text-xl text-primary/80 font-serif ml-2 font-light">
                       / {pkg.guestCount}
                     </span>
                   </div>
@@ -213,7 +213,7 @@ export function PriceList({ onNavigate }: PriceListProps) {
             <div className="col-span-3 grid grid-cols-1 md:grid-cols-2 gap-x-16 gap-y-12">
               {bookingTerms.map((term, i) => (
                 <div key={i}>
-                  <span className="block text-secondary font-mono text-xs mb-2">
+                  <span className="block text-gold-light font-mono text-xs mb-2">
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div className="border-t border-secondary pt-4">
@@ -231,7 +231,7 @@ export function PriceList({ onNavigate }: PriceListProps) {
             <h3 className="text-3xl md:text-4xl font-serif text-primary mb-6">
               {getTranslation(language, "additionalServicesTitle")}
             </h3>
-            <p className="text-primary/60 leading-relaxed font-light">
+            <p className="text-primary/80 leading-relaxed font-light">
               {getTranslation(language, "additionalServicesDesc")}
             </p>
           </div>
@@ -246,7 +246,7 @@ export function PriceList({ onNavigate }: PriceListProps) {
                   <span className="text-lg text-primary font-medium min-w-0 flex-1 pr-4">
                     {item.service}
                   </span>
-                  <span className="text-lg text-primary/60 font-serif whitespace-nowrap flex-shrink-0">
+                  <span className="text-lg text-primary/80 font-serif whitespace-nowrap flex-shrink-0">
                     {item.price}
                   </span>
                 </div>

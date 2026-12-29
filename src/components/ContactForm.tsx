@@ -258,9 +258,9 @@ export function ContactForm({ selectedPackage = "" }: ContactFormProps) {
   };
 
   const inputCls =
-    "w-full bg-transparent border-b border-primary/20 py-4 text-primary placeholder:text-primary/40 focus:outline-none focus:ring-0 focus:ring-offset-0 focus:border-secondary transition-colors duration-300 font-light rounded-none";
+    "w-full bg-transparent border-b border-primary/20 py-4 text-primary field-placeholder focus:outline-none focus:ring-0 focus:ring-offset-0 focus:border-secondary transition-colors duration-300 font-light rounded-none";
   const labelCls =
-    "block text-xs uppercase tracking-widest text-primary/60 mb-2 font-medium";
+    "block text-xs uppercase tracking-widest text-primary/80 mb-2 font-medium";
 
   const contactItems = [
     {
@@ -312,8 +312,9 @@ export function ContactForm({ selectedPackage = "" }: ContactFormProps) {
           className="mb-24"
         />
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-24">
-          <div className="lg:col-span-4 space-y-16">
+        {/* Phone order: details, form, "why us"; on desktop "why us" sits under the details */}
+        <div className="contact-layout grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-24">
+          <div className="lg:col-span-4">
             <div>
               <h3 className="text-2xl font-serif text-primary mb-8">
                 {t("contactDetails")}
@@ -327,7 +328,7 @@ export function ContactForm({ selectedPackage = "" }: ContactFormProps) {
                     >
                       <Icon className="h-6 w-6 text-secondary flex-shrink-0 mt-1" />
                       <div>
-                        <span className="block text-xs uppercase tracking-widest text-primary/40 mb-1">
+                        <span className="block text-xs uppercase tracking-widest text-primary/80 mb-1">
                           {label}
                         </span>
                         {href && textToCopy ? (
@@ -349,7 +350,7 @@ export function ContactForm({ selectedPackage = "" }: ContactFormProps) {
                   )
                 )}
                 <div className="pt-6 border-t border-primary/10">
-                  <span className="block text-xs uppercase tracking-widest text-primary/40 mb-3">
+                  <span className="block text-xs uppercase tracking-widest text-primary/80 mb-3">
                     {t("findUsOn")}
                   </span>
                   <div className="flex gap-4">
@@ -377,21 +378,9 @@ export function ContactForm({ selectedPackage = "" }: ContactFormProps) {
                 </div>
               </div>
             </div>
-
-            <div className="bg-primary p-8 md:p-12 text-[#faf9f7]">
-              <h4 className="text-2xl font-serif mb-6">{t("whyUs")}</h4>
-              <ul className="space-y-4 font-light text-white/70">
-                {whyUsItems.map((item) => (
-                  <li key={item} className="flex items-center gap-3">
-                    <div className="w-1.5 h-1.5 bg-secondary flex-shrink-0" />
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
           </div>
 
-          <div className="lg:col-span-8 bg-white p-8 md:p-16 border border-primary/5">
+          <div className="contact-form-cell lg:col-span-8 bg-white p-8 md:p-16 border border-primary/5">
             <h3 className="text-3xl font-serif text-primary mb-12">
               {t("quoteForm")}
             </h3>
@@ -601,6 +590,18 @@ export function ContactForm({ selectedPackage = "" }: ContactFormProps) {
                   : t("sendMessage")}
               </SwissButton>
             </form>
+          </div>
+
+          <div className="lg:col-span-4 bg-primary p-8 md:p-12 text-[#faf9f7]">
+            <h4 className="text-2xl font-serif mb-6">{t("whyUs")}</h4>
+            <ul className="space-y-4 font-light text-white/70">
+              {whyUsItems.map((item) => (
+                <li key={item} className="flex items-center gap-3">
+                  <div className="w-1.5 h-1.5 bg-secondary flex-shrink-0" />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </Container>

@@ -56,7 +56,7 @@ export function DatePicker({
           variant={"outline"}
           className={cn(
             "w-full justify-start text-left font-light rounded-none border-x-0 border-t-0 border-b border-primary/20 bg-transparent px-0 py-4 text-primary hover:bg-transparent hover:text-primary shadow-none h-auto text-base",
-            !date && "text-primary/40",
+            !date && "text-primary/80",
             className
           )}
           aria-invalid={ariaInvalid}
@@ -104,8 +104,7 @@ export function DatePicker({
             day_disabled:
               "text-secondary/40 opacity-60 cursor-not-allowed pointer-events-none",
             month: "w-full space-y-4",
-            caption:
-              "flex items-center justify-center w-full pb-3 mb-1",
+            caption: "flex items-center justify-center w-full pb-3 mb-1",
             caption_label:
               "mbar-calendar-caption-label pointer-events-none relative z-[1] inline-flex h-12 w-full items-center justify-between rounded-none border border-secondary/25 bg-primary px-4 font-serif text-[1.05rem] tracking-wide text-secondary",
             caption_dropdowns:

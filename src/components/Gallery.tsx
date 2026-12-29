@@ -8,7 +8,7 @@ import {
   useRef,
   useState,
 } from "react";
-import { getTranslation, type TranslationKey } from "../utils/translations";
+import { getTranslation } from "../utils/translations";
 import { useLanguage } from "../context/LanguageContext";
 import { Container } from "./Container";
 import { SectionHeader } from "./SectionHeader";
@@ -25,7 +25,6 @@ interface GalleryImage {
   alt: string;
   title: string;
   category: GalleryImageCategory;
-  captionKey?: TranslationKey;
 }
 
 interface GalleryVideo {
@@ -46,17 +45,30 @@ const VIDEO_SWIPE_THRESHOLD = 50;
 const VIDEO_SWIPE_DIRECTION_RATIO = 1.4;
 
 // Cocktails
-import imgCocktailsAviation from "../assets/gallery-cocktails-aviation.webp";
-import imgCocktailsAperol from "../assets/gallery-cocktails-aperol.webp";
-import imgCocktailsCloverclub from "../assets/gallery-cocktails-cloverclub.webp";
-import imgCocktailsGintonic from "../assets/gallery-cocktails-gintonic.webp";
-import imgCocktailsGringo from "../assets/gallery-cocktails-gringo.webp";
-import imgCocktailsNegroni from "../assets/gallery-cocktails-negroni.webp";
-import imgCocktailsPornStar from "../assets/gallery-cocktails-porn-star-martini.webp";
-import imgCocktailsSiesta from "../assets/gallery-cocktails-siesta.webp";
-import imgCocktailsVermouth from "../assets/gallery-cocktails-vermouth-cocktail.webp";
-import imgCocktailsWs from "../assets/gallery-cocktails-ws.webp";
-import imgCocktailsYennefer from "../assets/gallery-cocktails-yennefer.webp";
+import imgCocktailsPornStar from "../assets/gallery-cocktails-porn-star-martini.jpg";
+import imgCocktailsAviation from "../assets/gallery-cocktails-aviation.jpg";
+import imgCocktailsCloverClub from "../assets/gallery-cocktails-clover-club.jpg";
+import imgCocktailsSiesta from "../assets/gallery-cocktails-siesta.jpg";
+import imgCocktailsYennefer from "../assets/gallery-cocktails-yennefer.jpg";
+import imgCocktailsWhiskeySour from "../assets/gallery-cocktails-whiskey-sour.jpg";
+import imgCocktailsAperol from "../assets/gallery-cocktails-aperol-spritz.jpg";
+import imgCocktailsAmarettoSour from "../assets/gallery-cocktails-amaretto-sour.jpg";
+import imgCocktailsPassionFruitMojito from "../assets/gallery-cocktails-passion-fruit-mojito.jpg";
+import imgCocktailsNegroni from "../assets/gallery-cocktails-negroni.jpg";
+import imgCocktailsGinTonic from "../assets/gallery-cocktails-gin-tonic.jpg";
+import imgCocktailsGringo from "../assets/gallery-cocktails-gringo.jpg";
+import imgCocktailsMargarita from "../assets/gallery-cocktails-margarita.jpg";
+import imgCocktailsKairo from "../assets/gallery-cocktails-kairo.jpg";
+import imgCocktailsSolFuego from "../assets/gallery-cocktails-sol-fuego.jpg";
+import imgCocktailsRivaSpritz from "../assets/gallery-cocktails-riva-spritz.jpg";
+import imgCocktailsNewYorkSour from "../assets/gallery-cocktails-new-york-sour.jpg";
+import imgCocktailsBeesKnees from "../assets/gallery-cocktails-bees-knees.jpg";
+import imgCocktailsBramble from "../assets/gallery-cocktails-bramble.jpg";
+import imgCocktailsSafariCo2 from "../assets/gallery-cocktails-safari-co2.jpg";
+import imgCocktailsStrawberry from "../assets/gallery-cocktails-strawberry.jpg";
+import imgCocktailsDaiquiri from "../assets/gallery-cocktails-daiquiri.jpg";
+import imgCocktailsShots from "../assets/gallery-cocktails-shots.jpg";
+import imgCocktailsNonAlcoholic from "../assets/gallery-cocktails-non-alcoholic.jpg";
 
 // Bar setup
 import imgBar4 from "../assets/gallery-bar-setup-4.webp";
@@ -89,83 +101,150 @@ import imgEventsCocktailsLineup from "../assets/gallery-events-cocktails-lineup.
 import imgEventsCocktailsTrio from "../assets/gallery-events-cocktails-trio.webp";
 
 const galleryImages: GalleryImage[] = [
-  // Cocktails
+  // Cocktails — full menu pages (name and ingredients are in the picture), menu order
+  {
+    src: imgCocktailsPornStar,
+    alt: "Porn Star Martini",
+    title: "Porn Star Martini",
+    category: "cocktails",
+  },
   {
     src: imgCocktailsAviation,
     alt: "Aviation",
     title: "Aviation",
     category: "cocktails",
-    captionKey: "cocktailAviationCaption",
+  },
+  {
+    src: imgCocktailsCloverClub,
+    alt: "Clover Club",
+    title: "Clover Club",
+    category: "cocktails",
   },
   {
     src: imgCocktailsSiesta,
     alt: "Siesta",
     title: "Siesta",
     category: "cocktails",
-    captionKey: "cocktailSiestaCaption",
   },
   {
     src: imgCocktailsYennefer,
-    alt: "Yennefer cocktail",
+    alt: "Yennefer",
     title: "Yennefer",
     category: "cocktails",
-    captionKey: "cocktailYenneferCaption",
   },
   {
-    src: imgCocktailsCloverclub,
-    alt: "Clover Club",
-    title: "Clover Club",
-    category: "cocktails",
-    captionKey: "cocktailCloverClubCaption",
-  },
-  {
-    src: imgCocktailsGringo,
-    alt: "Gringo",
-    title: "Gringo",
-    category: "cocktails",
-    captionKey: "cocktailGringoCaption",
-  },
-  {
-    src: imgCocktailsNegroni,
-    alt: "Negroni",
-    title: "Negroni",
-    category: "cocktails",
-    captionKey: "cocktailNegroniCaption",
-  },
-  {
-    src: imgCocktailsPornStar,
-    alt: "Porn Star Martini",
-    title: "Porn Star Martini",
-    category: "cocktails",
-    captionKey: "cocktailPornStarCaption",
-  },
-  {
-    src: imgCocktailsVermouth,
-    alt: "Vermouth cocktail",
-    title: "Vermouth cocktail",
-    category: "cocktails",
-    captionKey: "cocktailVermouthCaption",
-  },
-  {
-    src: imgCocktailsWs,
+    src: imgCocktailsWhiskeySour,
     alt: "Whiskey Sour",
     title: "Whiskey Sour",
     category: "cocktails",
-    captionKey: "cocktailWhiskeySourCaption",
   },
   {
     src: imgCocktailsAperol,
     alt: "Aperol Spritz",
     title: "Aperol Spritz",
     category: "cocktails",
-    captionKey: "cocktailAperolCaption",
   },
   {
-    src: imgCocktailsGintonic,
-    alt: "Gin Tonic",
-    title: "Gin Tonic",
+    src: imgCocktailsAmarettoSour,
+    alt: "Amaretto Sour",
+    title: "Amaretto Sour",
     category: "cocktails",
-    captionKey: "cocktailGinTonicCaption",
+  },
+  {
+    src: imgCocktailsPassionFruitMojito,
+    alt: "Mojito z marakują",
+    title: "Mojito z marakują",
+    category: "cocktails",
+  },
+  {
+    src: imgCocktailsNegroni,
+    alt: "Negroni",
+    title: "Negroni",
+    category: "cocktails",
+  },
+  {
+    src: imgCocktailsGinTonic,
+    alt: "Gin & Tonic",
+    title: "Gin & Tonic",
+    category: "cocktails",
+  },
+  {
+    src: imgCocktailsGringo,
+    alt: "Gringo",
+    title: "Gringo",
+    category: "cocktails",
+  },
+  {
+    src: imgCocktailsMargarita,
+    alt: "Margarita",
+    title: "Margarita",
+    category: "cocktails",
+  },
+  {
+    src: imgCocktailsKairo,
+    alt: "Kairo",
+    title: "Kairo",
+    category: "cocktails",
+  },
+  {
+    src: imgCocktailsSolFuego,
+    alt: "Sol Fuego",
+    title: "Sol Fuego",
+    category: "cocktails",
+  },
+  {
+    src: imgCocktailsRivaSpritz,
+    alt: "Riva Spritz",
+    title: "Riva Spritz",
+    category: "cocktails",
+  },
+  {
+    src: imgCocktailsNewYorkSour,
+    alt: "New York Sour",
+    title: "New York Sour",
+    category: "cocktails",
+  },
+  {
+    src: imgCocktailsBeesKnees,
+    alt: "Bee's Knees",
+    title: "Bee's Knees",
+    category: "cocktails",
+  },
+  {
+    src: imgCocktailsBramble,
+    alt: "Bramble",
+    title: "Bramble",
+    category: "cocktails",
+  },
+  {
+    src: imgCocktailsSafariCo2,
+    alt: "Safari CO.2",
+    title: "Safari CO.2",
+    category: "cocktails",
+  },
+  {
+    src: imgCocktailsStrawberry,
+    alt: "Strawberry",
+    title: "Strawberry",
+    category: "cocktails",
+  },
+  {
+    src: imgCocktailsDaiquiri,
+    alt: "Daiquiri",
+    title: "Daiquiri",
+    category: "cocktails",
+  },
+  {
+    src: imgCocktailsShots,
+    alt: "Szoty",
+    title: "Szoty",
+    category: "cocktails",
+  },
+  {
+    src: imgCocktailsNonAlcoholic,
+    alt: "Koktajle bezalkoholowe",
+    title: "Koktajle bezalkoholowe",
+    category: "cocktails",
   },
   // Bar setup — the bar itself, no people (photos with people go to Events)
   { src: imgBar4, alt: "Bar setup", title: "Bar Setup 4", category: "setup" },
@@ -363,12 +442,6 @@ function getExpandRowIndices(count: number, cols: number): number[] {
   );
 }
 
-function getCocktailCaption(language: string, image: GalleryImage) {
-  return image.category === "cocktails" && image.captionKey
-    ? getTranslation(language, image.captionKey)
-    : "";
-}
-
 function VideoThumbnail({
   videoId,
   title,
@@ -439,11 +512,16 @@ export function Gallery() {
 
   const filteredImages = useMemo(() => {
     if (selectedFilter === "video") return [];
-    if (selectedFilter === "all") return galleryImages;
+    if (selectedFilter === "all") {
+      // Real events first, then the bar; the cocktail menu closes the photos.
+      return (["events", "setup", "cocktails"] as const).flatMap((category) =>
+        galleryImages.filter((image) => image.category === category)
+      );
+    }
     return galleryImages.filter((image) => image.category === selectedFilter);
   }, [selectedFilter]);
 
-  // "All" mixes videos into the grid (after photos); "video" shows them alone.
+  // "All" shows videos after the photos; "video" shows them alone.
   const filteredVideos = useMemo(() => {
     if (selectedFilter === "video" || selectedFilter === "all") {
       return galleryVideos;
@@ -451,13 +529,26 @@ export function Gallery() {
     return [];
   }, [selectedFilter]);
 
-  const filteredItems = useMemo<GalleryItem[]>(
-    () => [
-      ...filteredImages.map((data) => ({ kind: "image" as const, data })),
-      ...filteredVideos.map((data) => ({ kind: "video" as const, data })),
-    ],
-    [filteredImages, filteredVideos]
-  );
+  // Menu pages are portrait and need more air, so they get a grid of their own.
+  const sections = useMemo(() => {
+    const toItem = (data: GalleryImage): GalleryItem => ({
+      kind: "image",
+      data,
+    });
+    const isMenu = (image: GalleryImage) => image.category === "cocktails";
+    const all: { id: "photos" | "menu" | "videos"; items: GalleryItem[] }[] = [
+      {
+        id: "photos",
+        items: filteredImages.filter((image) => !isMenu(image)).map(toItem),
+      },
+      { id: "menu", items: filteredImages.filter(isMenu).map(toItem) },
+      {
+        id: "videos",
+        items: filteredVideos.map((data) => ({ kind: "video", data })),
+      },
+    ];
+    return all.filter((section) => section.items.length > 0);
+  }, [filteredImages, filteredVideos]);
 
   const activeVideo = useMemo(
     () =>
@@ -513,15 +604,6 @@ export function Gallery() {
       videoSwipeStartRef.current = null;
     },
     [hasVideoNavigation, openNextVideo, openPrevVideo]
-  );
-
-  const expandLg = useMemo(
-    () => getExpandRowIndices(filteredItems.length, 3),
-    [filteredItems.length]
-  );
-  const expandMd = useMemo(
-    () => getExpandRowIndices(filteredItems.length, 2),
-    [filteredItems.length]
   );
 
   useEffect(() => {
@@ -580,11 +662,6 @@ export function Gallery() {
 
     lightboxRef.current = new SimpleLightbox(links, {
       overlayOpacity: 0.95,
-      captionSelector: "self",
-      captionsData: "title",
-      captionPosition: "bottom",
-      captionDelay: 0,
-      captionClass: "gallery-lightbox-caption",
       animationSpeed: 250,
       widthRatio: 0.9,
       heightRatio: 0.9,
@@ -596,7 +673,7 @@ export function Gallery() {
       lightboxRef.current?.destroy();
       lightboxRef.current = null;
     };
-  }, [filteredImages, language]);
+  }, [filteredImages]);
 
   return (
     <div className="min-h-screen bg-[#faf9f7] pt-16 pb-20">
@@ -623,7 +700,7 @@ export function Gallery() {
               className={`text-sm uppercase tracking-widest transition-colors duration-300 ${
                 selectedFilter === filter.id
                   ? "text-primary font-bold border-b-2 border-secondary pb-1"
-                  : "text-primary/50 hover:text-primary pb-1"
+                  : "text-primary/80 hover:text-primary pb-1"
               }`}
             >
               {filter.name}
@@ -631,93 +708,108 @@ export function Gallery() {
           ))}
         </div>
 
-        {/* Grid Section - Strict Grid, No Gaps or Small Gaps, Sharp Edges */}
-        <div
-          ref={galleryRef}
-          className="gallery-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-1 bg-[#faf9f7] border border-primary/10"
-        >
-          {filteredItems.map((item, index) => {
-            const shouldExpandLg = expandLg.includes(index);
-            const shouldExpandMd = expandMd.includes(index);
-            const expandClasses = [
-              shouldExpandMd && "gallery-item-expand-md",
-              shouldExpandLg && "gallery-item-expand-lg",
-            ]
-              .filter(Boolean)
-              .join(" ");
+        {/* Grid Section — photos edge to edge, portrait menu pages and videos spaced */}
+        <div ref={galleryRef} className="gallery-sections">
+          {sections.map(({ id, items }) => {
+            const isMenu = id === "menu";
+            const isSpaced = id !== "photos";
+            const expandLg = isSpaced
+              ? []
+              : getExpandRowIndices(items.length, 3);
+            const expandMd = isSpaced
+              ? []
+              : getExpandRowIndices(items.length, 2);
+            return (
+              <div
+                key={id}
+                className={
+                  isSpaced
+                    ? "gallery-portrait-grid"
+                    : "gallery-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-1 bg-[#faf9f7] border border-primary/10"
+                }
+              >
+                {items.map((item, index) => {
+                  const expandClasses = [
+                    expandMd.includes(index) && "gallery-item-expand-md",
+                    expandLg.includes(index) && "gallery-item-expand-lg",
+                  ]
+                    .filter(Boolean)
+                    .join(" ");
 
-            if (item.kind === "video") {
-              const { videoId, title } = item.data;
-              return (
-                <motion.div
-                  key={`video-${videoId}`}
-                  initial={{ opacity: 0 }}
-                  animate={{ opacity: 1 }}
-                  transition={{ duration: 0.4 }}
-                  className={`video-tile group relative aspect-[4/3] overflow-hidden bg-white ${expandClasses}`}
-                >
-                  <button
-                    type="button"
-                    onClick={() => setVideoOpenId(videoId)}
-                    className="block w-full h-full cursor-pointer relative text-left"
-                    aria-label={`${getTranslation(language, "galleryPlayVideo")}: ${title}`}
-                    title={title}
-                  >
-                    <VideoThumbnail
-                      videoId={videoId}
-                      title={title}
-                      className="video-thumb w-full h-full object-cover object-top"
-                    />
-                    <div className="video-overlay absolute inset-0 bg-linear-to-t from-black/75 via-black/40 to-black/15">
-                      <div className="absolute inset-0 flex flex-col justify-between p-4 pointer-events-none">
-                        <div className="flex justify-start">
-                          <span className="rounded-full border border-white/20 bg-black/45 px-4 py-1.5 text-[10px] font-medium uppercase tracking-[0.22em] text-white shadow-md backdrop-blur-sm">
-                            {getTranslation(language, "galleryShorts")}
+                  if (item.kind === "video") {
+                    const { videoId, title } = item.data;
+                    return (
+                      <motion.div
+                        key={`video-${videoId}`}
+                        initial={{ opacity: 0 }}
+                        animate={{ opacity: 1 }}
+                        transition={{ duration: 0.4 }}
+                        className="video-tile group relative overflow-hidden"
+                      >
+                        <button
+                          type="button"
+                          onClick={() => setVideoOpenId(videoId)}
+                          className="block w-full h-full cursor-pointer relative text-left"
+                          aria-label={`${getTranslation(language, "galleryPlayVideo")}: ${title}`}
+                          title={title}
+                        >
+                          <VideoThumbnail
+                            videoId={videoId}
+                            title={title}
+                            className="video-thumb w-full h-full object-cover object-top"
+                          />
+                          <div className="video-overlay absolute inset-0">
+                            <div className="absolute inset-0 flex flex-col justify-between p-4 pointer-events-none">
+                              <div className="flex justify-start">
+                                <span className="video-badge">
+                                  {getTranslation(language, "galleryShorts")}
+                                </span>
+                              </div>
+                            </div>
+                            <div className="flex h-full items-center justify-center">
+                              <span className="video-play">
+                                <Play
+                                  className="ml-1 h-8 w-8 fill-current"
+                                  fill="currentColor"
+                                />
+                              </span>
+                            </div>
+                          </div>
+                          <div className="absolute inset-0 border border-white/10 opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+                        </button>
+                      </motion.div>
+                    );
+                  }
+
+                  const image = item.data;
+                  return (
+                    <motion.div
+                      key={`${image.category}-${image.title}`}
+                      initial={{ opacity: 0 }}
+                      animate={{ opacity: 1 }}
+                      transition={{ duration: 0.4 }}
+                      className={`group relative ${isMenu ? "gallery-item-menu" : "aspect-[4/3]"} overflow-hidden bg-white ${expandClasses}`}
+                    >
+                      <a
+                        href={image.src}
+                        className="gallery-lightbox block w-full h-full cursor-pointer relative"
+                      >
+                        <ImageWithFallback
+                          src={image.src}
+                          alt={image.alt}
+                          className="w-full h-full object-cover"
+                          loading="lazy"
+                        />
+                        <div className="absolute inset-0 bg-primary/20 opacity-0 transition-opacity duration-500 group-hover:opacity-100 flex items-center justify-center">
+                          <span className="bg-white/90 text-primary px-6 py-3 text-sm uppercase tracking-widest font-medium backdrop-blur-sm">
+                            {getTranslation(language, "galleryView")}
                           </span>
                         </div>
-                      </div>
-                      <div className="flex h-full items-center justify-center">
-                        <span className="video-play flex h-18 w-18 items-center justify-center rounded-full bg-white/92 text-primary shadow-2xl ring-8 ring-white/10">
-                          <Play
-                            className="ml-1 h-8 w-8 fill-current"
-                            fill="currentColor"
-                          />
-                        </span>
-                      </div>
-                    </div>
-                    <div className="absolute inset-0 border border-white/10 opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
-                  </button>
-                </motion.div>
-              );
-            }
-
-            const image = item.data;
-            return (
-              <motion.div
-                key={`${image.category}-${image.title}`}
-                initial={{ opacity: 0 }}
-                animate={{ opacity: 1 }}
-                transition={{ duration: 0.4 }}
-                className={`group relative aspect-[4/3] overflow-hidden bg-white ${expandClasses}`}
-              >
-                <a
-                  href={image.src}
-                  className="gallery-lightbox block w-full h-full cursor-pointer relative"
-                  title={getCocktailCaption(language, image)}
-                >
-                  <ImageWithFallback
-                    src={image.src}
-                    alt={image.alt}
-                    className="w-full h-full object-cover"
-                    loading="lazy"
-                  />
-                  <div className="absolute inset-0 bg-primary/20 opacity-0 transition-opacity duration-500 group-hover:opacity-100 flex items-center justify-center">
-                    <span className="bg-white/90 text-primary px-6 py-3 text-sm uppercase tracking-widest font-medium backdrop-blur-sm">
-                      {getTranslation(language, "galleryView")}
-                    </span>
-                  </div>
-                </a>
-              </motion.div>
+                      </a>
+                    </motion.div>
+                  );
+                })}
+              </div>
             );
           })}
         </div>

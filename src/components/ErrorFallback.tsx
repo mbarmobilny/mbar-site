@@ -30,7 +30,7 @@ export function ErrorFallback({ error, onReset }: ErrorFallbackProps) {
           {isChunkLoadError ? t("errorUpdatedMessage") : t("errorMessage")}
         </p>
         {import.meta.env.DEV && (
-          <p className="text-primary/50 mb-4 font-mono text-xs break-all">
+          <p className="text-primary/80 mb-4 font-mono text-xs break-all">
             {error.message}
           </p>
         )}

@@ -62,7 +62,7 @@ export function CityLanding({ city, onNavigate }: CityLandingProps) {
             transition={{ duration: 0.6 }}
             className="lg:col-span-8"
           >
-            <span className="text-[10px] uppercase tracking-[0.45em] text-secondary block mb-3">
+            <span className="text-[10px] uppercase tracking-[0.45em] text-gold-dark block mb-3">
               {copy.label}
             </span>
             <div className="w-8 h-0.5 bg-secondary mb-8" />
@@ -77,7 +77,7 @@ export function CityLanding({ city, onNavigate }: CityLandingProps) {
               {copy.paragraphs.map((paragraph) => (
                 <p
                   key={paragraph.slice(0, 32)}
-                  className="text-base text-primary/70 font-light leading-relaxed border-l-2 border-secondary/50 pl-5"
+                  className="text-base text-primary/80 font-light leading-relaxed border-l-2 border-secondary/50 pl-5"
                 >
                   {paragraph}
                 </p>
@@ -160,7 +160,7 @@ export function CityLanding({ city, onNavigate }: CityLandingProps) {
                 <h3 className="text-xl font-serif text-primary mb-3">
                   {getTranslation(language, service.title)}
                 </h3>
-                <p className="text-sm text-primary/60 leading-relaxed">
+                <p className="text-sm text-primary/80 leading-relaxed">
                   {getTranslation(language, service.desc)}
                 </p>
               </div>
@@ -182,7 +182,7 @@ export function CityLanding({ city, onNavigate }: CityLandingProps) {
                 className={
                   index === 0
                     ? "border-b border-r border-primary/10 p-4 text-center text-sm uppercase tracking-widest bg-primary text-[#faf9f7]"
-                    : "border-b border-r border-primary/10 p-4 text-center text-sm uppercase tracking-widest text-primary/70 hover:bg-white transition-colors duration-500"
+                    : "border-b border-r border-primary/10 p-4 text-center text-sm uppercase tracking-widest text-primary/80 hover:bg-white transition-colors duration-500"
                 }
               >
                 {area}

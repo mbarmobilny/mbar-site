@@ -79,7 +79,7 @@ export function Services() {
 
   return (
     <section className="bg-[#faf9f7] pt-12 md:pt-24 pb-0 border-t border-primary/10">
-      <Container className="mb-24">
+      <Container className="services-band-top mb-24">
         {/* Section Header */}
         <SectionHeader
           label={language === "pl" ? "Zakres usług" : "Scope of services"}
@@ -98,7 +98,7 @@ export function Services() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
-                className="group border-b border-r border-primary/10 p-6 md:p-10 min-h-[280px] flex flex-col justify-between hover:bg-white transition-colors duration-500 relative overflow-hidden"
+                className="services-cell group border-b border-r border-primary/10 p-6 md:p-10 min-h-[280px] flex flex-col justify-between hover:bg-white transition-colors duration-500 relative overflow-hidden"
               >
                 <div className="absolute top-0 right-0 p-4 opacity-10 font-serif text-5xl text-primary group-hover:opacity-20 transition-opacity">
                   {service.number}
@@ -110,7 +110,7 @@ export function Services() {
                   <h3 className="text-xl font-serif text-primary mb-3 group-hover:text-secondary transition-colors duration-300">
                     {service.title}
                   </h3>
-                  <p className="text-sm text-primary/60 leading-relaxed">
+                  <p className="text-sm text-primary/80 leading-relaxed">
                     {service.description}
                   </p>
                 </div>
@@ -122,14 +122,14 @@ export function Services() {
 
       {/* Additional Info Grid - Full Width dark strip */}
       <div className="w-full bg-primary text-[#faf9f7]">
-        <Container className="py-24">
+        <Container className="services-band py-24">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 bg-white/10 gap-px border border-white/10">
             {additionalServices.map((service, index) => {
               const Icon = service.icon;
               return (
                 <div
                   key={index}
-                  className="p-8 md:p-12 bg-primary hover:bg-[#16423a] transition-colors min-h-[300px] flex flex-col justify-start"
+                  className="services-cell p-8 md:p-12 bg-primary hover:bg-[#16423a] transition-colors min-h-[300px] flex flex-col justify-start"
                 >
                   <Icon className="w-10 h-10 mb-6 text-secondary" />
                   <h4 className="text-xl font-serif text-[#faf9f7] mb-3">
@@ -146,7 +146,7 @@ export function Services() {
       </div>
 
       {/* Process Section */}
-      <Container className="py-24">
+      <Container className="services-band py-24">
         <SectionHeader
           label={language === "pl" ? "Jak działamy" : "How we work"}
           title={getTranslation(language, "processTitle")}
@@ -178,15 +178,15 @@ export function Services() {
             return (
               <div
                 key={i}
-                className="group relative p-8 md:p-12 bg-[#faf9f7] hover:bg-white transition-colors h-64 flex flex-col justify-between"
+                className="services-cell group relative p-8 md:p-12 bg-[#faf9f7] hover:bg-white transition-colors h-64 flex flex-col justify-between"
               >
                 <div className="flex items-center justify-between">
-                  <span className="text-sm text-secondary font-bold tracking-widest">
+                  <span className="text-sm text-gold-dark font-bold tracking-widest">
                     {item.step}
                   </span>
                   <Icon className="w-5 h-5 text-primary/20 group-hover:text-secondary transition-colors duration-300" />
                 </div>
-                <div className="mt-auto">
+                <div className="services-step-title mt-auto">
                   <h4 className="text-2xl font-serif text-primary mb-2">
                     {item.title}
                   </h4>

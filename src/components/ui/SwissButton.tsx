@@ -23,7 +23,7 @@ const variantMap: Record<Variant, { wrapper: string; fill: string }> = {
     fill: "bg-primary",
   },
   secondary: {
-    wrapper: "border border-primary/30 text-primary/60 hover:text-[#faf9f7]",
+    wrapper: "border border-primary/30 text-primary/80 hover:text-[#faf9f7]",
     fill: "bg-primary",
   },
   inverse: {

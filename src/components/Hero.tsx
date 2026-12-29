@@ -40,10 +40,10 @@ export function Hero({ onNavigate }: HeroProps) {
           </h1>
 
           <p className="mb-10 max-w-md">
-            <span className="block text-base font-light text-primary/70 border-l-2 border-secondary pl-4 py-1">
+            <span className="block text-base font-light text-primary/80 border-l-2 border-secondary pl-4 py-1">
               {getTranslation(language, "heroDescription")}
             </span>
-            <span className="block mt-4 text-xs uppercase tracking-[0.25em] text-primary/60">
+            <span className="block mt-4 text-xs uppercase tracking-[0.25em] text-primary/80">
               {getTranslation(language, "heroServiceArea")}
             </span>
           </p>
@@ -51,6 +51,7 @@ export function Hero({ onNavigate }: HeroProps) {
           <div className="flex flex-col gap-4 w-full max-w-sm">
             <SwissButton
               onClick={() => onNavigate("contact")}
+              variant="inverse"
               justify="between"
               fullWidth
             >

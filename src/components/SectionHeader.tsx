@@ -32,7 +32,7 @@ export function SectionHeader({
     >
       {/* Ліва колонка — мітка + декоративна риска */}
       <div className="lg:col-span-3 flex flex-col justify-end mb-6 lg:mb-0">
-        <span className="text-[10px] uppercase tracking-[0.45em] text-secondary block mb-3">
+        <span className="text-[10px] uppercase tracking-[0.45em] text-gold-dark block mb-3">
           {label.replace(/^—\s*/, "")}
         </span>
         <div className="w-8 h-0.5 bg-secondary" />
@@ -54,7 +54,7 @@ export function SectionHeader({
             {title}
           </Heading>
           {description && (
-            <p className="text-sm text-primary/55 max-w-sm font-light leading-relaxed md:text-right">
+            <p className="text-sm text-primary/80 max-w-sm font-light leading-relaxed md:text-right">
               {description}
             </p>
           )}

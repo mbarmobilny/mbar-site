@@ -73,7 +73,7 @@ export const translations = {
     aboutTitle: "O mBar",
     aboutSubtitle: "Pasja do doskonałości w każdym koktajlu",
     aboutText1:
-      "Za mBar stoi Yan Maihur — barman z {years}-letnim doświadczeniem zbudowanym przez setki godzin za barem i nieustanny rozwój. Szkolenia, testowanie nowych technik i doskonalenie detali to stały element naszej pracy. Podchodzimy do niej pedantycznie — każdy ruch, proporcja i element serwisu mają dla nas znaczenie.",
+      "Za mBar stoi Yan Maihur — barman z {years}-letnim doświadczeniem zbudowanym przez tysiące godzin za barem i nieustanny rozwój. Szkolenia, testowanie nowych technik i doskonalenie detali to stały element naszej pracy. Podchodzimy do niej pedantycznie — każdy ruch, proporcja i element serwisu mają dla nas znaczenie.",
     aboutText2:
       "Inspiruje nas japońska precyzja i świadoma sztuka miksologii. Wierzymy, że dobry drink to efekt rzemiosła, koncentracji i przemyślanych decyzji — nigdy przypadku.",
     founder: "Założyciel",
@@ -117,28 +117,6 @@ export const translations = {
     galleryPlayVideo: "Odtwórz wideo",
     galleryShorts: "Shorts",
     galleryService: "Serwis",
-    cocktailAviationCaption:
-      "AVIATION\nAksamitny · Kwiatowy · Klarowny\n—\nGin / Maraschino / Creme de Violette / Cytrusy / Milk punch",
-    cocktailSiestaCaption:
-      "SIESTA\nGorzko-cytrusowy · Orzeźwiający · Wyrazisty\n—\nTequila / Campari / Grejpfrut / Cytrusy",
-    cocktailYenneferCaption:
-      "YENNEFER\nLekki · Botaniczny · Świeży\n—\nGin / Likier z kwiatu bzu / Jabłko / Cytrusy",
-    cocktailCloverClubCaption:
-      "CLOVER CLUB\nMalinowy · Aksamitny · Zbalansowany\n—\nGin / Wytrawny wermut / Malina / Cytrusy",
-    cocktailGringoCaption:
-      "GRINGO\nOwocowy · Elegancki · Harmonijny\n—\nWódka malinowa / Bianco wermut / Wanilia / Kokos / Jabłko / Ziołowy bitter",
-    cocktailNegroniCaption:
-      "NEGRONI\nKlasyczny · Gorzko-ziołowy · Mocny\n—\nGin / Cynar / Słodki wermut",
-    cocktailPornStarCaption:
-      "PORN STAR MARTINI\nTropikalny · Soczysty · Orzeźwiający\n—\nWódka / Marakuja / Wanilia / Cytrusy / Prosecco",
-    cocktailVermouthCaption:
-      "VERMOUTH COCKTAIL\nTropikalny · Owocowy · Subtelny\n—\nWódka aromatyzowana owocami / Białe hiszpańskie wino / Banan",
-    cocktailWhiskeySourCaption:
-      "WHISKEY SOUR\nKlasyczny · Cytrusowy · Zbalansowany\n—\nWhiskey / Cytrusy / Angostura / Pianka",
-    cocktailAperolCaption:
-      "APEROL SPRITZ\nLekki · Słoneczny · Bąbelkowy\n—\nAperol / Prosecco / Woda gazowana",
-    cocktailGinTonicCaption:
-      "GIN & TONIC\nAutorski · Aromatyczny · Świeży\n—\nGin aromatyzowany owocami / Ręcznie robiony tonic",
 
     // Prices
     pricesLabel: "Nasze pakiety",
@@ -159,7 +137,7 @@ export const translations = {
     additionalDrinks: "50 dodatkowych napojów bezalkoholowych",
     additionalDrinksPrice: "400 zł",
     travelFee: "Dojazd (powyżej 100 km)",
-    travelFeePrice: "1.5 zł/km",
+    travelFeePrice: "1,5 zł/km",
     popular: "Popularne",
     basic: "Podstawowy",
     premium: "Premium",
@@ -327,7 +305,7 @@ export const translations = {
     aboutTitle: "About mBar",
     aboutSubtitle: "Passion for excellence in every cocktail",
     aboutText1:
-      "Behind mBar stands Yan Maihur — a bartender with {years} years of hands-on experience, built through hundreds of service hours and continuous investment in development. Training, experimenting with modern techniques, and refining every detail are a constant part of our work. We approach it with precision — every movement, proportion, and element of service matters.",
+      "Behind mBar stands Yan Maihur — a bartender with {years} years of hands-on experience, built through thousands of service hours and continuous investment in development. Training, experimenting with modern techniques, and refining every detail are a constant part of our work. We approach it with precision — every movement, proportion, and element of service matters.",
     aboutText2:
       "We are inspired by Japanese precision and the conscious art of mixology. We believe a great cocktail is the result of craftsmanship, focus, and deliberate decisions — never coincidence.",
     founder: "Founder",
@@ -381,28 +359,6 @@ export const translations = {
     galleryPlayVideo: "Play video",
     galleryShorts: "Shorts",
     galleryService: "Service",
-    cocktailAviationCaption:
-      "AVIATION\nVelvety · Floral · Clear\n—\nGin / Maraschino / Crème de Violette / Citrus / Milk punch",
-    cocktailSiestaCaption:
-      "SIESTA\nBitter-citrus · Refreshing · Bold\n—\nTequila / Campari / Grapefruit / Citrus",
-    cocktailYenneferCaption:
-      "YENNEFER\nLight · Botanical · Fresh\n—\nGin / Elderflower liqueur / Apple / Citrus",
-    cocktailCloverClubCaption:
-      "CLOVER CLUB\nRaspberry · Velvety · Balanced\n—\nGin / Dry vermouth / Raspberry / Citrus",
-    cocktailGringoCaption:
-      "GRINGO\nFruity · Elegant · Harmonious\n—\nRaspberry vodka / Bianco vermouth / Vanilla / Coconut / Apple / Herbal bitter",
-    cocktailNegroniCaption:
-      "NEGRONI\nClassic · Bitter-herbal · Strong\n—\nGin / Cynar / Sweet vermouth",
-    cocktailPornStarCaption:
-      "PORN STAR MARTINI\nTropical · Juicy · Refreshing\n—\nVodka / Passion fruit / Vanilla / Citrus / Prosecco",
-    cocktailVermouthCaption:
-      "VERMOUTH COCKTAIL\nTropical · Fruity · Subtle\n—\nFruit-infused vodka / White Spanish wine / Banana",
-    cocktailWhiskeySourCaption:
-      "WHISKEY SOUR\nClassic · Citrusy · Balanced\n—\nWhiskey / Citrus / Angostura / Foam",
-    cocktailAperolCaption:
-      "APEROL SPRITZ\nLight · Sunny · Bubbly\n—\nAperol / Prosecco / Soda water",
-    cocktailGinTonicCaption:
-      "GIN & TONIC\nSignature · Aromatic · Fresh\n—\nFruit-infused gin / Handcrafted tonic",
 
     // Prices
     pricesLabel: "Our packages",

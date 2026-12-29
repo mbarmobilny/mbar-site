@@ -35,7 +35,7 @@ export function CallToAction({ onNavigate }: CallToActionProps) {
                 </span>
               )}
             </h3>
-            <p className="text-base md:text-lg text-primary/50 leading-relaxed font-light">
+            <p className="text-base md:text-lg text-primary/80 leading-relaxed font-light">
               {language === "pl"
                 ? "Skontaktuj się z nami, aby omówić szczegóły i stworzyć niezapomniane wspomnienia."
                 : "Contact us to discuss details and create unforgettable memories."}
