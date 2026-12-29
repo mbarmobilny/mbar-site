@@ -1,5 +1,7 @@
 [build]
-  command = "npm run build"
+  # Netlify restores node_modules from its cache, so puppeteer's postinstall
+  # does not run again and Chrome can be missing: install it before prerendering.
+  command = "npx puppeteer browsers install chrome && npm run build"
   publish = "dist"
 
 [build.environment]
