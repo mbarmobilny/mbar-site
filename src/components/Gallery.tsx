@@ -218,8 +218,8 @@ const galleryImages: GalleryImage[] = [
   },
   {
     src: imgCocktailsSafariCo2,
-    alt: "Safari CO.2",
-    title: "Safari CO.2",
+    alt: "Safari CO₂",
+    title: "Safari CO₂",
     category: "cocktails",
   },
   {
